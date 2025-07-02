@@ -10,7 +10,7 @@ package «discretion» where
   -- add any additional package configuration options here
 
 require mathlib from git
-  "https://github.com/leanprover-community/mathlib4.git"
+  "https://github.com/leanprover-community/mathlib4.git" @ "8386af85095c985aa33ed448aa9890a40cc5fa00"
 
 @[default_target]
 lean_lib «Discretion» where
