@@ -10,8 +10,11 @@ package «discretion» where
   -- add any additional package configuration options here
 
 require mathlib from git
-  "https://github.com/leanprover-community/mathlib4.git" @ "8386af85095c985aa33ed448aa9890a40cc5fa00"
+  "https://github.com/leanprover-community/mathlib4.git" @ "e310d11de5a2c247a686a9d054fb8526cdd30e06"
 
 @[default_target]
 lean_lib «Discretion» where
   -- add any library configuration options here
+
+lean_lib «PremonoidalKernel» where
+  roots := #[`PremonoidalKernel, `PremonoidalKernelTests]
